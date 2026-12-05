@@ -10,3 +10,4 @@ tensorflow
 textblob
 snorkel
 ipykernel
+torch

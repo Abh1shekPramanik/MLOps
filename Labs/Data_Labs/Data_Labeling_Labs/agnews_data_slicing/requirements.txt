@@ -1,0 +1,8 @@
+snorkel
+torch
+textblob
+scikit-learn
+pandas
+matplotlib
+ipykernel
+jupyterlab
